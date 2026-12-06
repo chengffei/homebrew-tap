@@ -1,6 +1,6 @@
 cask "clip" do
-  version "0.12.0"
-  sha256 "bcb19ce902e9c34fc672d7b08d7614f9b536dc4aa8c067232c04477dd3dffc4e"
+  version "0.12.1"
+  sha256 "517debb6ae697bda13b0b50b80b36194fa31cc81f3f10c5e1bca53e64a98b373"
 
   url "https://github.com/chengffei/clip/releases/download/v#{version}/Clip-#{version}.dmg"
   name "Clip"
