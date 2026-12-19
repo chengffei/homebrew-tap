@@ -1,6 +1,6 @@
 cask "leaf" do
-  version "0.5.2"
-  sha256 "c3280e5c2ccc7fb16c307692a15a5e6b5ec694677c6f84b72e71acc68248adfd"
+  version "0.5.3"
+  sha256 "f9ed97b2984d6307d27f95a77a2becaa2280ad91e1272dc39685d006130d7863"
 
   url "https://github.com/chengffei/leaf/releases/download/v#{version}/Leaf.dmg"
   name "Leaf"
