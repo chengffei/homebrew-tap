@@ -1,6 +1,6 @@
 cask "uptick" do
-  version "0.9.0"
-  sha256 "4db2ed110770b473510fdaf61905acacebe8935400bcdcb28b33118e869a1c39"
+  version "0.9.1"
+  sha256 "5010496fa1bd1284e1f65cc8e61efe4418af47740b72ddc3aff5b5103950ac54"
 
   url "https://github.com/chengffei/uptick/releases/download/v#{version}/Uptick-#{version}.dmg"
   name "Uptick"
