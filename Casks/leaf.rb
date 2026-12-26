@@ -1,13 +1,13 @@
 cask "leaf" do
-  version "0.5.4"
+  version "0.5.5"
 
   on_arm do
-    sha256 "a77adcadf8f7c937a36d6c14ef63b1b123483294ad74602f721dbbfc4b97978d"
+    sha256 "e9d834d54d789e1ef38d0ef3ac241b10e494c1d76ac1de5730db43b6f88c062c"
 
     url "https://github.com/chengffei/leaf/releases/download/v#{version}/Leaf-AppleSilicon.dmg"
   end
   on_intel do
-    sha256 "b4975c7f4061baa1b0ea242943f12bd30b8d8c7f066761261c84d300dd53c64f"
+    sha256 "2b1e4b93f129acd02bc17fa78b78b518817fc2c7ee30adaec4550a2bb38c7933"
 
     url "https://github.com/chengffei/leaf/releases/download/v#{version}/Leaf.dmg"
   end
