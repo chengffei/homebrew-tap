@@ -1,6 +1,6 @@
 cask "rill" do
-  version "0.10.0"
-  sha256 "2ec19b76b72a7352a13748d0143be77c484e5c542a1c727b2ae65d63dd89fd23"
+  version "0.10.1"
+  sha256 "c49ab0386ad40839b92c536e15d3260c8c75ff7672a3eb31d9df23c0642f8c02"
 
   url "https://github.com/chengffei/rill/releases/download/v#{version}/Rill-#{version}.dmg"
   name "Rill"
