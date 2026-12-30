@@ -1,13 +1,13 @@
 cask "winnow" do
-  version "0.5.1"
+  version "0.5.2"
 
   on_arm do
-    sha256 "013c9f3da3cff991150f5df1a5c8fdd206e28cd5b01e439723ea93d248a3ec07"
+    sha256 "4ce6946d3b65f0ea7f6724b2d7710dccd799a702f336ab520897c8f1e0c7ff2d"
 
     url "https://github.com/chengffei/winnow/releases/download/v#{version}/Winnow-#{version}-AppleSilicon.dmg"
   end
   on_intel do
-    sha256 "ccc923767126fef4f38b987bbbc35211c1160fe9eda59f80ef60ae746e5daaca"
+    sha256 "3f1bcc73c23e2e4c9bb9a1b6b67830e839d243ac8a55e9806e7085c1b8556165"
 
     url "https://github.com/chengffei/winnow/releases/download/v#{version}/Winnow-#{version}.dmg"
   end
